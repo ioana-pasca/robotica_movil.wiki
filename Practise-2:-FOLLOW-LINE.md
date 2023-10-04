@@ -1,4 +1,4 @@
-# Practise 1: FOLLOW LINE
+# Practise 2: FOLLOW LINE
 
 # Table of Contents
 1. [Introduction](#introduction)
