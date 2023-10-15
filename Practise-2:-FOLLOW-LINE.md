@@ -57,24 +57,31 @@ Luego otro problema que tuve fue encontrar el centroide porque no terminaba de e
 Una vez entendido todo esto solo me quedaba ajustar valores de PIDs, que es la parte que más me ha consumido dada la dificultad de tener que meter valores aleatoriamente hasta que cuadren.
 
 Aquí me estaba pasando en los valores de los PIDs:
+
 ![weird turns](https://github.com/ioana-pasca/robotica_movil/blob/main/resources/videos/P2/weird_turns.gif)
 
 Aquí todo lo contrario, me faltaba añadirle más a los valores del PID:
+
 ![lack twist](https://github.com/ioana-pasca/robotica_movil/blob/main/resources/videos/P2/lack_twist.gif)
 
 Se puede ver perfectamente como oscialaba demasiado el sistema:
+
 ![too much osiclation](https://github.com/ioana-pasca/robotica_movil/blob/main/resources/videos/P2/too_much_oscilation.gif)
 
-Proceso de ajustar PID...
+Proceso de ajustar PID:
+
 ![tunning](https://github.com/ioana-pasca/robotica_movil/blob/main/resources/videos/P2/tunning--.gif)
 
-Más ajustes...
+Más ajustes:
+
 ![adjusting](https://github.com/ioana-pasca/robotica_movil/blob/main/resources/videos/P2/adjusting--.gif)
 
-Me quedé bastante cerca de conseguirlo...
+Me quedé bastante cerca de conseguirlo:
+
 ![so close](https://github.com/ioana-pasca/robotica_movil/blob/main/resources/videos/P2/so_close---.gif)
 
 Intenté meterle más velocidad, y casi lo conseguí perfecto, pero me frustré teniendo que ajustar los PIDs y terminé dejando la versión que si que funcionaba de manera decente.
+
 ![trying more speed](https://github.com/ioana-pasca/robotica_movil/blob/main/resources/videos/P2/trying_more_speed.gif)
 
 ### Valores Nulos
