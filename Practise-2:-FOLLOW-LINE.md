@@ -46,18 +46,38 @@ Para empezar no sabía que lo que estaba usando eran limites de colores en HSV, 
 ### Coordenadas en pixeles
 Tampoco terminaba de entender muy bien el sistema de coordenadas en pixeles y con [está página](https://pyimagesearch.com/2021/01/20/opencv-getting-and-setting-pixels/) lo llegué a visualizar mejor.
 
-# Centroide
+### Centroide
 Luego otro problema que tuve fue encontrar el centroide porque no terminaba de entender cómo hacerlo ni de dónde sacarlo. Empecé a comprenderlo con la [siguiente página](https://learnopencv.com/find-center-of-blob-centroid-using-opencv-cpp-python/), pero todavía no lo conseguí hacer ya que no sabía que imagen tenía que pasar a binario. Esta era la imagen con la máscara aplicada.
 
 ![image bad centroid](https://github.com/ioana-pasca/robotica_movil/blob/main/resources/imgs/P2/bad_centroid.png)
 
 ![image good centroid](https://github.com/ioana-pasca/robotica_movil/blob/main/resources/imgs/P2/good_centroid.png)
 
-# Ajustar PIDs
+### Ajustar PIDs
 Una vez entendido todo esto solo me quedaba ajustar valores de PIDs, que es la parte que más me ha consumido dada la dificultad de tener que meter valores aleatoriamente hasta que cuadren.
 
+Aquí me estaba pasando en los valores de los PIDs:
+![weird turns](https://github.com/ioana-pasca/robotica_movil/blob/main/resources/videos/P2/weird_turns.gif)
 
+Aquí todo lo contrario, me faltaba añadirle más a los valores del PID:
+![lack twist](https://github.com/ioana-pasca/robotica_movil/blob/main/resources/videos/P2/lack_twist.gif)
 
+Se puede ver perfectamente como oscialaba demasiado el sistema:
+![too much osiclation](https://github.com/ioana-pasca/robotica_movil/blob/main/resources/videos/P2/too_much_oscilation.gif)
+
+Proceso de ajustar PID...
+![tunning](https://github.com/ioana-pasca/robotica_movil/blob/main/resources/videos/P2/tunning--.gif)
+
+Más ajustes...
+![adjusting](https://github.com/ioana-pasca/robotica_movil/blob/main/resources/videos/P2/adjusting--.gif)
+
+Me quedé bastante cerca de conseguirlo...
+![so close](https://github.com/ioana-pasca/robotica_movil/blob/main/resources/videos/P2/so_close---.gif)
+
+Intenté meterle más velocidad, y casi lo conseguí perfecto, pero me frustré teniendo que ajustar los PIDs y terminé dejando la versión que si que funcionaba de manera decente.
+![trying more speed](https://github.com/ioana-pasca/robotica_movil/blob/main/resources/videos/P2/trying_more_speed.gif)
+
+### Valores Nulos
 Aquí no entendía que error me estaba saltando, y es que resulta que a la hora de que el valor M["m00"] diese cero estaba tratando mal el error y me decía que la tupla estaba fuera de rango. Aunque no sale en el vide, se ve como de repente simplemente deja de ir, y estaba cerca de completar la vuelta.
 
 [![Video Thumbnail Error](https://github.com/ioana-pasca/robotica_movil/blob/main/resources/imgs/P2/thumbnail_error_tuple.png)](https://youtu.be/hZAkLgd-ciE)
@@ -87,5 +107,6 @@ Pero de esta forma obviaba que la M dejaba de tener un valor válido para "m00".
 ```
 
 ## Conclusions
+Esta práctica proporcionó una valiosa experiencia en el desarrollo de sistemas de control autónomos utilizando tecnologías de visión por computadora y controladores PID. Aunque surgieron desafíos, se lograron avances significativos en el seguimiento de la línea, lo que llevó a la implementación de un coche autónomo capaz de navegar por el circuito. El proceso de ajuste de los parámetros PID demostró ser un desafío significativo pero ilustrativo de la importancia del control en sistemas autónomos.
 
 [![Video Thumbnail final version](https://github.com/ioana-pasca/robotica_movil/blob/main/resources/imgs/P2/thumbnail_final_version.png)](https://youtu.be/vqLU8n-Sb7s)
