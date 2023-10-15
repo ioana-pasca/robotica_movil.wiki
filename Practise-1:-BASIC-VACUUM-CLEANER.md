@@ -60,7 +60,7 @@ laser_dist_comprobation = laser_comprobation(laser)
 ### FMS
 It was initially challenging for me to understand how to create the state machine since I come from a ROS background in C++, however, it turned out to be as simple as using conditional statements (ifs) and thinking about how each state should transition to the next.
 
-![fms](https://github.com/ioana-pasca/robotica_movil/blob/main/resources/imgs/fms.drawio.png)
+![fms](https://github.com/ioana-pasca/robotica_movil/blob/main/resources/imgs/P1/fms.drawio.png)
 
 ### Sleeps
 One important lesson learned is to avoid using sleep commands (time.sleep()) whenever possible, as they can lead to inefficient code execution and hinder responsiveness.
@@ -83,4 +83,4 @@ Adjusting timings:
 
 The final results!!
 
-[![Video Thumbnail](https://github.com/ioana-pasca/robotica_movil/blob/main/resources/imgs/Screenshot%20from%20prueba_buena.webm.png)](https://youtu.be/JaiT35U9ANg)
+[![Video Thumbnail](https://github.com/ioana-pasca/robotica_movil/blob/main/resources/imgs/P1/Screenshot%20from%20prueba_buena.webm.png)](https://youtu.be/JaiT35U9ANg)
