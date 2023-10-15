@@ -40,18 +40,27 @@ A la hora de abordar la práctica se nos dieron una serie de facilidades para te
 
 Pero a mi con estos links no me fueron suficiente para entender cómo llegar a hacerlo por lo que buscando encontré los siguientes que me fueron de más ayuda.
 
+### Tratar la imagen
 Para empezar no sabía que lo que estaba usando eran limites de colores en HSV, por lo que no podía aplicarlos directamente en la imagen ya que es BGR. Gracias a [está página](https://www.tutorialspoint.com/how-to-mask-an-image-in-opencv-python) lo descubrí.
 
+### Coordenadas en pixeles
 Tampoco terminaba de entender muy bien el sistema de coordenadas en pixeles y con [está página](https://pyimagesearch.com/2021/01/20/opencv-getting-and-setting-pixels/) lo llegué a visualizar mejor.
 
+# Centroide
 Luego otro problema que tuve fue encontrar el centroide porque no terminaba de entender cómo hacerlo ni de dónde sacarlo. Empecé a comprenderlo con la [siguiente página](https://learnopencv.com/find-center-of-blob-centroid-using-opencv-cpp-python/), pero todavía no lo conseguí hacer ya que no sabía que imagen tenía que pasar a binario. Esta era la imagen con la máscara aplicada.
 
+![image bad centroid](https://github.com/ioana-pasca/robotica_movil/blob/main/resources/imgs/P2/bad_centroid.png)
+
+![image good centroid](https://github.com/ioana-pasca/robotica_movil/blob/main/resources/imgs/P2/good_centroid.png)
+
+# Ajustar PIDs
 Una vez entendido todo esto solo me quedaba ajustar valores de PIDs, que es la parte que más me ha consumido dada la dificultad de tener que meter valores aleatoriamente hasta que cuadren.
 
-*meter videos y explciar lo que voy probando en cada uno*
+
 
 Aquí no entendía que error me estaba saltando, y es que resulta que a la hora de que el valor M["m00"] diese cero estaba tratando mal el error y me decía que la tupla estaba fuera de rango. Aunque no sale en el vide, se ve como de repente simplemente deja de ir, y estaba cerca de completar la vuelta.
 
+[![Video Thumbnail Error](https://github.com/ioana-pasca/robotica_movil/blob/main/resources/imgs/P2/thumbnail_error_tuple.png)](https://youtu.be/hZAkLgd-ciE)
 
 Así trataba el error anteriormente
 ```python
@@ -78,3 +87,5 @@ Pero de esta forma obviaba que la M dejaba de tener un valor válido para "m00".
 ```
 
 ## Conclusions
+
+[![Video Thumbnail final version](https://github.com/ioana-pasca/robotica_movil/blob/main/resources/imgs/P2/thumbnail_final_version.png)](https://youtu.be/vqLU8n-Sb7s)
