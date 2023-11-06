@@ -3,8 +3,7 @@
 # Table of Contents
 1. [Introduction](#introducción)
 2. [Teoria](#teoria)
-3. [Dificultades](#dificultades)
-4. [Conclusiones](#conclusiones)
+3. [Dificultades y Conclusiones](#dificultades-y-conclusiones)
 
 ## Introducción
 En [esta práctica](https://jderobot.github.io/RoboticsAcademy/exercises/AutonomousCars/obstacle_avoidance) tratamos de evitar obstáculos a partir de crear fuerzas asociadas al objetivo y al obstáculo.
@@ -41,9 +40,7 @@ Desventajas del Algoritmo del Campo de Fuerza Virtual: El robot tiende a oscilar
 Algoritmo del Histograma de Campo de Fuerza Virtual:
 Este algoritmo mejora el algoritmo del Campo de Fuerza Virtual al utilizar una estructura de datos llamada Histograma Polar. El robot mantiene un histograma de los valores instantáneos de sus sensores. Luego, basándose en un umbral establecido por el programador, el programa detecta los mínimos (valles) en el histograma polar. El robot sigue los ángulos correspondientes a estos valores.
 
-## Dificultades
+## Dificultades y Conclusiones
 El ajuste de parámetros es lo que más me ha costado con diferencia.
 
 ![1 esquive](https://github.com/ioana-pasca/robotica_movil/blob/main/resources/videos/P3/evita_!.gif)
-
-## Conclusiones
