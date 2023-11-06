@@ -44,4 +44,6 @@ Este algoritmo mejora el algoritmo del Campo de Fuerza Virtual al utilizar una e
 ## Dificultades
 El ajuste de parámetros es lo que más me ha costado con diferencia.
 
+![1 esquive](https://github.com/ioana-pasca/robotica_movil/blob/main/resources/videos/P3/evita_!.gif)
+
 ## Conclusiones
