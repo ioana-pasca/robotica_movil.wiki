@@ -7,7 +7,7 @@
 4. [Conclusiones](#conclusiones)
 
 ## Introducción
-En [esta práctica](https://jderobot.github.io/RoboticsAcademy/exercises/AutonomousCars/obstacle_avoidance) 
+En [esta práctica](https://jderobot.github.io/RoboticsAcademy/exercises/AutonomousCars/obstacle_avoidance) tratamos de evitar obstáculos a partir de crear fuerzas asociadas al objetivo y al obstáculo.
 
 ![image obstacle_avoidance](https://github.com/ioana-pasca/robotica_movil/blob/main/resources/imgs/P3/obstacle_avoidance.png)
 
