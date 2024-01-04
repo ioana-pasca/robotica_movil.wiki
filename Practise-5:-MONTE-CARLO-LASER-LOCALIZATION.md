@@ -1,0 +1,1 @@
+We were given the option to not use the plataform that was use previously, so in this case I will not be using unibotics, insted I will use a python program that our professor has provided us.
