@@ -45,4 +45,4 @@ What bothers me is that I tried everything to make this work knowing that finall
 ## Conclusions
 I am glad that the particles converge quickly, but it is frustrating not knowing how to fix the issue that I have already talked about.
 
-[](https://youtube.com/shorts/ZGP72opciQU?feature=share)
+[video](https://youtube.com/shorts/ZGP72opciQU?feature=share)
