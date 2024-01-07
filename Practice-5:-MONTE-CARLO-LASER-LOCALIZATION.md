@@ -9,6 +9,8 @@ We were given the option to not use the plataform that was use previously, so in
 ## Introduction
 In this assigment we must locate our robot using the particle filter, further in the blog i will get into more detail. There are some steps that we must follow in order to achive this.
 
+To do so we were given code from our teacher that facilitated the aproach to this practice
+
 ## Theory
 The particle filter ..., but specifically in this practise we are using the Monte Carlo Localization (MCL)
 
