@@ -41,7 +41,7 @@ Desventajas del Algoritmo del Campo de Fuerza Virtual: El robot tiende a oscilar
 Algoritmo del Histograma de Campo de Fuerza Virtual:
 Este algoritmo mejora el algoritmo del Campo de Fuerza Virtual al utilizar una estructura de datos llamada Histograma Polar. El robot mantiene un histograma de los valores instantáneos de sus sensores. Luego, basándose en un umbral establecido por el programador, el programa detecta los mínimos (valles) en el histograma polar. El robot sigue los ángulos correspondientes a estos valores.
 
-## Dificultades y explicación del código
+## Dificultades y explicacion del codigo
 El ajuste de parámetros es lo que más me ha costado con diferencia. Igualmente hay varias partes del código a resaltar.
 
 Primero son necesarias varias funciones como la de parse_laser_data que viene en el propio enunciado de la práctica pero para resumir lo que hace coge todas las medidas del láser, guarda en una lista de tuplas la distancia junto al ángulo que marca el láser en cada rayo. 
