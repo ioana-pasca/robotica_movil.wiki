@@ -1,9 +1,10 @@
 # Práctica 3: OBSTACLE AVOIDANCE
 
 # Table of Contents
-1. [Introduction](#introducción)
+1. [Introduction](#introduccion)
 2. [Teoria](#teoria)
-3. [Dificultades y Conclusiones](#dificultades-y-conclusiones)
+3. [Dificultades y explicacion del codigo](#dificultades-y-explicacióo-del-cóoigo)
+4. [Conclusiones](#conclusiones)
 
 ## Introducción
 En [esta práctica](https://jderobot.github.io/RoboticsAcademy/exercises/AutonomousCars/obstacle_avoidance) tratamos de evitar obstáculos a partir de crear fuerzas asociadas al objetivo y al obstáculo.
@@ -40,7 +41,28 @@ Desventajas del Algoritmo del Campo de Fuerza Virtual: El robot tiende a oscilar
 Algoritmo del Histograma de Campo de Fuerza Virtual:
 Este algoritmo mejora el algoritmo del Campo de Fuerza Virtual al utilizar una estructura de datos llamada Histograma Polar. El robot mantiene un histograma de los valores instantáneos de sus sensores. Luego, basándose en un umbral establecido por el programador, el programa detecta los mínimos (valles) en el histograma polar. El robot sigue los ángulos correspondientes a estos valores.
 
-## Dificultades y Conclusiones
-El ajuste de parámetros es lo que más me ha costado con diferencia.
+## Dificultades y explicación del código
+El ajuste de parámetros es lo que más me ha costado con diferencia. Igualmente hay varias partes del código a resaltar.
+
+Primero son necesarias varias funciones como la de parse_laser_data que viene en el propio enunciado de la práctica pero para resumir lo que hace coge todas las medidas del láser, guarda en una lista de tuplas la distancia junto al ángulo que marca el láser en cada rayo. 
+
+La anterior función se complementa un poco con la de get_repulsive_vector. Lo que pasa en el bucle for es que las coordenadas polares se convierten a coordenadas cartesianas. A la distancia, en función de su tamaño, se le aplica un decaimiento exponencial. Y se multiplica por -1 para invertir la dirección del vector y que así sea una repulsión.
+
+La última función es absolute2relative que sirve para pasar de coordenadas absolutas a relativas, es decir, en vez de medir todo desde el punto de inicio del coche queremos medir distancias que tengan como punto inicial el coche y punto final el punto al que queramos ir. Simplemente a partir de unas operaciones matemáticas se puede obtener.
+
+Ahora hablaré del main.
+
+La primera parte se basa en obtener los datos del laser y los distintos vectores. Para el de repulsión uso la función get_repulsive_vector para obtener la fuerza de repulsión. Para el objetivo primero se usa la función pertinente que ofrece unibotics ```GUI.map.getNextTarget()``` y luego se pasan las coordenadas absolutas que nos da esta función a relativas con la posición del coche.
+
+Una vez ya tengo estos vectores puedo calcular el vector resultante con mediante una media ponderada, que consiste en hacer una suma y multiplicar sus componentes por un factor. Para saber qué factores usar lo que he hecho ha sido ir probando valores teniendo en cuenta que si la repulsión es muy alta podría llegar a perder el objetivo y si el objetivo es muy alto podría pasarse de largo. A parte de esto añadí que si el coche se estaba acercando al objetivo reduciera la velocidad y que si se acerca a un obstáculo le de más prioridad a este. Esto lo hice sumando o restando cada factor por un valor constante hasta que llegue a cierto punto y reinicie estos factores a lo que valían antes de encontrarse con los casos que he mencionado.
+
+Y por último está la condición para que obtenga el siguiente objetivo que es simplemente comparando la posción del coche con la posición destino.
+
+A parte de esto no hay mucho más que añadir del código. Solo decir la dificultad añadida de tener que ir probando resultados hasta que funcione el coche sabiendo que depende de cuanta CPU este siendo usada para que funcione mejor o peor porque el código en sí no tiene mucha más complicación que generar vectores y sumarlos teniendo en cuenta las cosas que he mencionado.
+
+Aunque me gustaría añadir que yo me confundí con la fase de prueba y la final ya que para probar se puede empezar añadiendo a la velocidad de giro solo el término "y" de la media de vectores para ver como reacciona y luego ya a la velocidad lineal la "x". Pero yo terminé añadiendo también la velocidad lineal a la de giro haciendo que siempre estuviera girando el coche en vez de ir en linea recta.
+
+## Conclusiones
+Ha sido difícil pero al final he conseguido que llegue a los objetivos y esquive los obstáculos
 
 ![1 esquive](https://github.com/ioana-pasca/robotica_movil/blob/main/resources/videos/P3/evita_!.gif)
