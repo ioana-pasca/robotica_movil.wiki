@@ -30,17 +30,16 @@ In theory this sounds good, bur in practice this is so hard to achive computatio
 ## Difficulties
 Thanks to the professor most of the heavy code part could be done and understood easily, so I had not many probles with the code itself.
 
-But I have encountered an issue that I can not fix. This has to do with this specific lines of the function of virtual_laser_beam:
-```python
-x = int(start_x + dx * i)
-y = int(start_y + dy * i)
+Nonetheless, we needed to do some functions, for example the "initialize_particles" function. This involved the generation of initial particle positions, taking into consideration constraints that prohibited them from spawning within walls or outside the map. To accomplish this, I devised a method to generate particles until the specified conditions were met. Valid particles were then added to the list, and when the maximum particle count was reached, the list was returned.
 
-if map_image[y, x] == OBSTACLE_VALUE:
-  return (x, y)
-```
-So what happens is that y and x eventually converts in float insted of int as originaly expected and because of that it generates an error when trying to extract "map_image[y, x]" since ints have to be entered into the array to be able to access its position. In the code that the professor originaly gave us only "dx * i" had int() and all my other classmates did not have an issue with this. To fix this I did what you see above, but doing this made the meassurement of laser in y negative, making it imposible to localizate my robot. 
+The "virtual_laser_beam" and "getParticleLaserData" functions only has a little modification compared to what the teacher gave us. In "virtual_laser_beam" I changed the name of the array of the map 
 
-What bothers me is that I tried everything to make this work knowing that finally all the particles end up joining together and quickly, but it would not locate the robot because of that.
+But I have encountered an issue that I found hard to fix. I forgot to convert the coordenates coming from the laser from "real world" to pixels in the map. Due to that I had float numbers to enter the array of the map image, witch caused an error beacause we need int numbers to enter an array. In the "getParticleLaserData" funtion I added a step in the laser rays wich made the computational consumption less heavy and adapt it to a particle, that is only a change of name variables.
+
+The last function I changed was "compute_particle_weights" were I gave each particle a weight given its error regarding the distance calculated by the robot's laser and the distance of the particle's laser. I haven taken into account a very small change to have a better localization.
+
+Taken all this funtions we can have a good performance of the filter, but to have a better one it is very important to reduce the calculation of the lasers, like I mentioned before, and have less than 500 particles.
+
 
 ## Conclusions
 I am glad that the particles converge quickly, but it is frustrating not knowing how to fix the issue that I have already talked about.
