@@ -43,5 +43,4 @@ However, I encountered a challenging issue that proved difficult to resolve. I o
 ## Conclusions
 It was hard figuring out some errors, but in the end I made it. I have noticed that, due to the heavy computational process, it causes some lag while showing the particles so it does not alling perfectly always while recording, so that is why in some examples it shows strangly.
 
-[video](https://youtube.com/shorts/ZGP72opciQU?feature=share)
-[![Video Thumbnail](https://github.com/ioana-pasca/robotica_movil/blob/main/resources/imgs/P5/video_thumbnail_particle.png)](https://github.com/ioana-pasca/robotica_movil/blob/main/resources/videos/P5/particle_buena_.mp4)
+[![Video Thumbnail](https://github.com/ioana-pasca/robotica_movil/blob/main/resources/imgs/P5/video_thumbnail_particle.png)](https://youtube.com/shorts/O_01V6alfjI)
