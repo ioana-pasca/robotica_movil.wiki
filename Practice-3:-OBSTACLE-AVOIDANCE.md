@@ -3,7 +3,7 @@
 # Table of Contents
 1. [Introduction](#introduccion)
 2. [Teoria](#teoria)
-3. [Dificultades y explicacion del codigo](#dificultades-y-explicacióo-del-cóoigo)
+3. [Dificultades y explicacion del codigo](#dificultades-y-explicacion-del-codigo)
 4. [Conclusiones](#conclusiones)
 
 ## Introducción
