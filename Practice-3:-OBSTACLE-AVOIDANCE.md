@@ -65,4 +65,4 @@ Aunque me gustaría añadir que yo me confundí con la fase de prueba y la final
 ## Conclusiones
 Ha sido difícil pero al final he conseguido que llegue a los objetivos y esquive los obstáculos
 
-[![Video Thumbnail final version](https://github.com/ioana-pasca/robotica_movil/blob/main/resources/imgs/P2/thumbnail_final_version.png)](https://youtu.be/A-5OUL9iPgc)
+[![Video Thumbnail final version](https://github.com/ioana-pasca/robotica_movil/blob/main/resources/imgs/P3/obstacle_avoidance.png)](https://youtu.be/A-5OUL9iPgc)
