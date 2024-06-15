@@ -76,3 +76,7 @@ Con la última versión lo único que me costó un poco es decidir el grosor del
 
 ## Conclusiones
 Después de dos semanas de esfuerzo he conseguido que navegue exitosamente hasta el objetivo. Aquí pongo un par de ejemplos que me parecen más interesantes ya que complica un poco el hecho de que sean caminos tan estrechos.
+
+https://youtu.be/J4En1HWPogA
+
+https://youtu.be/hE6kd0mqw1o
