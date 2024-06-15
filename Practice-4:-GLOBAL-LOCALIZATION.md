@@ -77,6 +77,6 @@ Con la última versión lo único que me costó un poco es decidir el grosor del
 ## Conclusiones
 Después de dos semanas de esfuerzo he conseguido que navegue exitosamente hasta el objetivo. Aquí pongo un par de ejemplos que me parecen más interesantes ya que complica un poco el hecho de que sean caminos tan estrechos.
 
-https://youtu.be/J4En1HWPogA
+https://github.com/ioana-pasca/robotica_movil/assets/92941087/bd657fde-e9aa-43a8-a4db-84f819352833
 
-https://youtu.be/hE6kd0mqw1o
+https://github.com/ioana-pasca/robotica_movil/assets/92941087/afb588ec-d1f2-4846-b961-37371e7fc669
