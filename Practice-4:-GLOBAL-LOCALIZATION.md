@@ -34,25 +34,21 @@ Algoritmos Específicos
 
 Hay varias partes del código a resaltar.
 
-Primero son necesarias varias funciones como la de get_map que carga el mapa desde una ruta especificada. Esta función imprime "Loading map..." para indicar que el mapa se está cargando y luego llama a MAP.getMap con la ruta del mapa para obtener los datos del mapa.
+Primero son necesarias varias funciones como la de get_map que carga el mapa desde una ruta especificada. Esta función llama a MAP.getMap con la ruta del mapa para obtener los datos del mapa.
 
 Otra función importante es grid_to_world, que convierte las coordenadas de la cuadrícula del mapa a coordenadas del mundo real. Calcula las coordenadas del mundo real basándose en las dimensiones del mapa y el tamaño del mundo, y luego devuelve las coordenadas del mundo real.
 
 La función absolute2relative convierte las coordenadas absolutas a coordenadas relativas con respecto al robot. Se calcula la diferencia en las coordenadas x e y y luego se rotan estas diferencias según el ángulo actual del robot para obtener las coordenadas relativas.
 
-Para el ajuste de la intensidad de la cuadrícula, se usa la función adjust_grid_intensity que normaliza la intensidad de la cuadrícula para una visualización más clara. Esta función encuentra el valor más alto en la cuadrícula, lo escala a 255, y luego ajusta todos los valores de la cuadrícula en consecuencia.
+Las funciones anteriores nos las han dado para poder hacer la práctica.
 
-La función create_directions genera una lista de direcciones posibles basadas en un radio dado. Esto es útil para encontrar los vecinos de una celda en la cuadrícula.
-
-La función find_neighbors encuentra las celdas vecinas de una posición dada en la cuadrícula, asegurándose de que estas celdas estén dentro de los límites del mapa.
-
-La función expand_obstacles es esencial para aumentar el tamaño de los obstáculos en el mapa, asegurando que el robot mantenga una distancia segura de estos.
+Para el ajuste de la intensidad de la cuadrícula, se usa la función adjust_grid_intensity que normaliza la intensidad de la cuadrícula para una visualización más clara. Esta función encuentra el valor mínimo y máximo en la cuadrícula, lo escala a 255, y luego ajusta todos los valores de la cuadrícula en consecuencia.
 
 La parte más crucial del código es la función construct_cost_grid. Esta función construye una cuadrícula de costos para la navegación, comenzando desde la posición objetivo y propagándose hasta la posición de inicio. Utiliza una cola de prioridad para explorar celdas en la cuadrícula, asignando costos según la distancia y la presencia de obstáculos. También visualiza la cuadrícula en intervalos regulares usando GUI.showNumpy.
 
 La función has_reached_target determina si el robot ha alcanzado el objetivo basándose en una distancia umbral.
 
-En el bucle principal, se carga el mapa, se obtiene la posición del objetivo y se construye la cuadrícula de costos. Luego, en cada iteración del bucle, se actualiza la posición del robot, se calcula la siguiente posición en la cuadrícula de costos y se mueve el robot hacia esa posición usando las funciones HAL.setV y HAL.setW para ajustar la velocidad lineal y angular respectivamente. Si el robot encuentra un obstáculo, ajusta su trayectoria en consecuencia.
+En el bucle principal, se carga el mapa, se obtiene la posición del objetivo y se construye la cuadrícula de costos. Luego, en cada iteración del bucle principal, el robot actualiza su posición, calcula la siguiente posición en la cuadrícula de costos y se mueve hacia esa posición usando las funciones HAL.setV y HAL.setW para ajustar la velocidad lineal y angular respectivamente.
 
 Lo que mayor dificultad me ha suponido es el mapa de gradientes, ya que me ha costado bastante que salga bien y que evitase las paredes.
 
